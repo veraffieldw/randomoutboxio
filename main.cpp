@@ -16,16 +16,6 @@ void mod_cycle() {
     (void)acc;
 }
 
-void count_bits() {
-    unsigned int n = 0b10110101u;
-    int bits = 0;
-    while (n != 0) {
-        bits += static_cast<int>(n & 1u);
-        n >>= 1;
-    }
-    (void)bits;
-}
-
 void least_multiple() {
     int a = 6, b = 8;
     int x = a, y = b;
@@ -39,15 +29,18 @@ void least_multiple() {
 }
 
 extern "C" int clever_lantern();
-extern "C" void lucid_thicket();
-extern "C" void radiant_canyon();
+extern "C" void vivid_compass();
+extern "C" void cedar_marble();
+extern "C" void clever_marble();
+extern "C" void serene_bridge();
 
 int main() {
     is_palindrome();
     mod_cycle();
-    count_bits();
     least_multiple();
-    lucid_thicket();
-    radiant_canyon();
+    vivid_compass();
+    cedar_marble();
+    clever_marble();
+    serene_bridge();
     return clever_lantern();
 }
