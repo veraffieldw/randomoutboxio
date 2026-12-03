@@ -1,16 +1,6 @@
 #include <string>
 #include <vector>
 
-void count_bits() {
-    unsigned int n = 0b10110101u;
-    int bits = 0;
-    while (n != 0) {
-        bits += static_cast<int>(n & 1u);
-        n >>= 1;
-    }
-    (void)bits;
-}
-
 void is_palindrome() {
     std::string text = "level";
     bool palindrome = true;
@@ -20,18 +10,6 @@ void is_palindrome() {
     (void)palindrome;
 }
 
-void least_multiple() {
-    int a = 6, b = 8;
-    int x = a, y = b;
-    while (y != 0) {
-        int t = x % y;
-        x = y;
-        y = t;
-    }
-    int lcm = a / x * b;
-    (void)lcm;
-}
-
 void mod_cycle() {
     int acc = 0;
     for (int i = 0; i < 20; ++i) acc = (acc + i * 3) % 7;
@@ -39,15 +17,13 @@ void mod_cycle() {
 }
 
 extern "C" int clever_lantern();
-extern "C" void verdant_beacon();
-extern "C" void noble_willow();
+extern "C" void noble_boulder();
+extern "C" void cobalt_quartz();
 
 int main() {
-    count_bits();
     is_palindrome();
-    least_multiple();
     mod_cycle();
-    verdant_beacon();
-    noble_willow();
+    noble_boulder();
+    cobalt_quartz();
     return clever_lantern();
 }
