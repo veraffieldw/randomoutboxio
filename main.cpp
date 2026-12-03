@@ -16,14 +16,38 @@ void mod_cycle() {
     (void)acc;
 }
 
+void count_bits() {
+    unsigned int n = 0b10110101u;
+    int bits = 0;
+    while (n != 0) {
+        bits += static_cast<int>(n & 1u);
+        n >>= 1;
+    }
+    (void)bits;
+}
+
+void least_multiple() {
+    int a = 6, b = 8;
+    int x = a, y = b;
+    while (y != 0) {
+        int t = x % y;
+        x = y;
+        y = t;
+    }
+    int lcm = a / x * b;
+    (void)lcm;
+}
+
 extern "C" int clever_lantern();
-extern "C" void noble_boulder();
-extern "C" void cobalt_quartz();
+extern "C" void lucid_thicket();
+extern "C" void radiant_canyon();
 
 int main() {
     is_palindrome();
     mod_cycle();
-    noble_boulder();
-    cobalt_quartz();
+    count_bits();
+    least_multiple();
+    lucid_thicket();
+    radiant_canyon();
     return clever_lantern();
 }
